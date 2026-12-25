@@ -1,5 +1,5 @@
 // service-worker.js — Meal Plan PWA
-const CACHE_NAME = 'mealplan-v3';
+const CACHE_NAME = 'mealplan-v4';
 const ASSETS = [
   './',
   './index.html'

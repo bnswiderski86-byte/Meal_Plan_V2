@@ -3274,6 +3274,98 @@ const recipes = {
       "Set the table while you wait. Or don't.",
       "Enjoy."
     ]
+  },
+
+  "Loaded Ramen Night": {
+    servings: "Serves 4",
+    prep: "Boil the eggs and slice the green onions up to 3 days ahead. Then dinner takes about 20 minutes.",
+    ingredients: [
+      "4 packs dry instant ramen, any flavor",
+      "1 lb thinly sliced steak or pork (or use leftover cooked chicken)",
+      "4 large eggs",
+      "1 bunch green onions, thinly sliced",
+      "2 cups fresh spinach or sliced cabbage",
+      "8 oz mushrooms, sliced",
+      "1 cup corn (frozen or canned)",
+      "3 cloves garlic, minced",
+      "1 tbsp fresh ginger, grated",
+      "1 tbsp vegetable oil",
+      "2 tbsp low-sodium soy sauce",
+      "1 tbsp toasted sesame oil",
+      "Toppings, if you like: sesame seeds, sriracha or chili crisp, lime wedges"
+    ],
+    steps: [
+      "Boil the eggs: lower them into boiling water and cook 7 minutes for a jammy yolk or 10 minutes for a firm yolk. Cool in ice water, peel, and cut in half.",
+      "Heat vegetable oil in a large pot over medium-high heat. Cook the meat 2-4 minutes until browned and cooked through. Stir in 1 tbsp of the soy sauce, then move the meat to a plate.",
+      "In the same pot, cook the mushrooms 4 minutes. Add garlic and ginger and stir 30 seconds.",
+      "Add 8 cups water and only 2 of the 4 seasoning packets. Bring to a boil.",
+      "Add the noodles and corn. Cook about 3 minutes, stirring to break up the noodles.",
+      "Turn off the heat. Stir in the spinach or cabbage, sesame oil, and the last 1 tbsp soy sauce. Taste, and add more seasoning packet only if it needs it.",
+      "Ladle into 4 bowls. Top each one with meat, egg, and green onions, and let everyone add their own toppings."
+    ]
+  },
+
+  "Korean BBQ Short Ribs": {
+    servings: "Serves 4",
+    prep: "Marinate the ribs the night before, or at least 4 hours ahead.",
+    ingredients: [
+      "3 lbs beef short ribs, flanken cut (thin strips cut across the bone, also sold as Korean style or LA style)",
+      "1/2 cup low-sodium soy sauce",
+      "1/4 cup brown sugar",
+      "1 pear or sweet apple, peeled and grated",
+      "6 cloves garlic, minced",
+      "1 tbsp fresh ginger, grated",
+      "2 tbsp toasted sesame oil",
+      "2 tbsp rice vinegar",
+      "1 bunch green onions, sliced (half for the marinade, half for topping)",
+      "1 tbsp sesame seeds",
+      "Cooked rice, for serving",
+      "1 head green leaf lettuce, for wrapping",
+      "Kimchi or quick-pickled cucumbers, for serving"
+    ],
+    steps: [
+      "Rinse the ribs in cold water to wash off any bits of bone. Pat dry.",
+      "Whisk soy sauce, brown sugar, grated pear, garlic, ginger, sesame oil, rice vinegar, and half the green onions in a bowl.",
+      "Put the ribs and marinade in a large zip-top bag. Turn to coat. Refrigerate at least 4 hours or overnight.",
+      "Heat the grill to medium-high. No grill? Turn on the broiler and line a baking sheet with foil.",
+      "Lift the ribs out and let the extra marinade drip off. Throw away the used marinade.",
+      "Grill or broil 3-4 minutes per side until browned and charred at the edges. Watch closely, because the sugar burns fast.",
+      "Rest 5 minutes. Top with sesame seeds and the rest of the green onions.",
+      "Serve with rice, lettuce leaves for wrapping, and kimchi. Cut the meat off the bone for little kids."
+    ]
+  },
+
+  "Sausage & Spinach Stuffed Manicotti": {
+    servings: "Serves 6",
+    prep: "Put the whole dish together up to 1 day ahead, cover, and refrigerate. Add 10-15 minutes to the covered baking time.",
+    ingredients: [
+      "1 box (8 oz) manicotti pasta tubes (about 14)",
+      "1 lb Italian sausage, mild or hot, casings removed",
+      "15 oz ricotta cheese",
+      "10 oz frozen spinach, thawed and squeezed very dry",
+      "2 cups mozzarella, shredded (half for the filling, half for the top)",
+      "1 cup parmesan, grated (half for the filling, half for the sauce)",
+      "1 large egg",
+      "1 tbsp olive oil",
+      "1 small onion, finely diced",
+      "4 cloves garlic, minced",
+      "1 can (28 oz) crushed tomatoes",
+      "1 cup heavy cream",
+      "2 tsp Italian seasoning",
+      "Salt and black pepper",
+      "Fresh basil, for topping (optional)"
+    ],
+    steps: [
+      "Preheat oven to 375F. Boil the manicotti 2 minutes less than the box says. Drain, rinse with cool water, and lay flat so they don't stick.",
+      "Brown the sausage in a large skillet over medium-high heat, breaking it into small crumbles, until no pink is left, 7-8 minutes. Move to a plate to cool. Drain off the grease.",
+      "Make the sauce in the same skillet: heat olive oil over medium heat and cook the onion 4-5 minutes until soft. Add garlic and stir 30 seconds.",
+      "Add crushed tomatoes and Italian seasoning. Simmer 10 minutes. Turn heat to low and stir in the cream and 1/2 cup parmesan. Taste, then add salt and pepper.",
+      "Make the filling: mix the cooled sausage, ricotta, spinach, 1 cup mozzarella, 1/2 cup parmesan, and the egg.",
+      "Spoon the filling into a large zip-top bag, snip off one corner, and squeeze it into each tube from both ends.",
+      "Spread 1 cup sauce in a 9x13 baking dish. Lay the stuffed tubes in one layer. Pour the rest of the sauce on top and sprinkle with the last 1 cup mozzarella.",
+      "Cover with foil and bake 25 minutes. Uncover and bake 10 more minutes until bubbly and golden and the middle reaches 165F.",
+      "Rest 10 minutes. Top with basil and serve."
+    ]
   }
 };
 const meals = [
@@ -3483,6 +3575,19 @@ const swapPool = [
   { name:"Takeout Night", cuisine:"american", seafood:false,
     desc:"Your choice — pick up whatever sounds good tonight.",
     gout:"Watch sodium and portion sizes. Avoid organ meat dishes and high-purine soups." },
+
+  // Add new meals at the END of this list. Saved swaps point to a meal by its position.
+  { name:"Loaded Ramen Night", cuisine:"asian", seafood:false,
+    desc:"Dry ramen all dressed up with sliced meat, a jammy egg, green onions, mushrooms, corn, and greens. Everyone tops their own bowl.",
+    gout:"Use half the seasoning packets to cut the sodium. Keep meat to about 4 oz and load up on egg and veggies." },
+
+  { name:"Korean BBQ Short Ribs", cuisine:"asian", seafood:false,
+    desc:"Thin-cut beef short ribs in a sweet soy, garlic, and pear marinade, grilled until charred. Served with rice, lettuce wraps, and kimchi.",
+    gout:"Beef is higher in purines, so keep it to about 4 oz of meat. Fill the plate with rice and lettuce wraps." },
+
+  { name:"Sausage & Spinach Stuffed Manicotti", cuisine:"italian", seafood:false,
+    desc:"Pasta tubes stuffed with Italian sausage, ricotta, and spinach, baked in a creamy tomato sauce with melted mozzarella.",
+    gout:"This one has a tomato sauce, so go light on it if tomato is a trigger. Keep the sausage portion moderate." },
 ];
 
 const weekLabels = ["Week One", "Week Two", "Week Three", "Week Four", "Week Five"];
@@ -4046,6 +4151,7 @@ function openSwapMenu(day) {
     american: { label: 'American', items: [] },
     mexican: { label: 'Mexican', items: [] },
     italian: { label: 'Italian', items: [] },
+    asian: { label: 'Asian', items: [] },
   };
   allOptions.forEach(opt => {
     const cuisine = opt.meal.cuisine;
@@ -4066,7 +4172,7 @@ function openSwapMenu(day) {
   });
 
   // Render each cuisine group
-  ['american', 'mexican', 'italian'].forEach(cuisine => {
+  ['american', 'mexican', 'italian', 'asian'].forEach(cuisine => {
     const group = groups[cuisine];
     if (group.items.length === 0) return;
 
@@ -4181,9 +4287,9 @@ document.addEventListener('keydown', (e) => {
 const GROCERY_CATEGORY_KEYWORDS = [
   ['Meat & Seafood', ['beef','chicken','pork','steak','bacon','shrimp','fish','turkey','sausage','ham','patties','patty','ground','skirt','brisket','ribs','tenderloin','cutlet','thigh','breast','wing','loin','hot dog','hotdog',' dogs','roast','chuck']],
   ['Dairy & Eggs', ['cheese','cheddar','mozzarella','parmesan','cream','milk','butter','sour cream','yogurt','egg','swiss','cotija','ricotta','provolone','mayo']],
-  ['Produce', ['lettuce','tomato','onion','garlic','cilantro','lime','lemon','avocado','pepper','corn','potato','carrot','celery','cabbage','spinach','herb','parsley','jalape','mushroom','scallion','green onion','basil','zucchini','thyme','bay leaf','bay leaves','orange','rosemary']],
+  ['Produce', ['lettuce','tomato','onion','garlic','cilantro','lime','lemon','avocado','pepper','corn','potato','carrot','celery','cabbage','spinach','herb','parsley','jalape','mushroom','scallion','green onion','basil','zucchini','thyme','bay leaf','bay leaves','orange','rosemary','ginger','pear']],
   ['Bakery & Bread', ['bun','bread','tortilla','roll','baguette','shell','rye','brioche','dough','muffin','croissant','pita','hoagie']],
-  ['Pantry & Dry Goods', ['rice','pasta','fettuccine','angel hair','flour','sugar','olive oil','vegetable oil','vinegar','sauce','broth','stock','seasoning','spice','can ','beans','salsa','ketchup','mustard','relish','pickle','bbq','honey','soy','worcestershire','panko','breadcrumbs','stuffing','gravy','jam','pineapple','cornmeal','oregano','paprika','caper']],
+  ['Pantry & Dry Goods', ['rice','pasta','fettuccine','angel hair','flour','sugar','olive oil','vegetable oil','vinegar','sauce','broth','stock','seasoning','spice','can ','beans','salsa','ketchup','mustard','relish','pickle','bbq','honey','soy','worcestershire','panko','breadcrumbs','stuffing','gravy','jam','pineapple','cornmeal','oregano','paprika','caper','ramen','sesame']],
   ['Frozen', ['frozen','fries']]
 ];
 const GROCERY_CATEGORY_ORDER = ['Meat & Seafood','Dairy & Eggs','Produce','Bakery & Bread','Pantry & Dry Goods','Frozen','Other'];
